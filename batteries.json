@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "updated": "2026-12-22",
+  "note": "Battery capacities (usable kWh where published, otherwise the published figure) and WLTP combined ranges as [lowest, highest] over the versions with that battery. No range = none known, never a calculated one.",
+  "sources": {
+    "open-ev-data-dataset": "https://github.com/open-ev-data/open-ev-data-dataset (CDLA-Permissive-2.0, see LICENSE-batteries.txt)",
+    "wikipedia": "Figures read on the models' pages at https://en.wikipedia.org on 2026-12-22",
+    "manufacturer": "Capacities from pages of makers, dealers or Wikipedia, read on 2026-12-22"
+  },
+  "makes": {
+    "Aion": {
+      "Y Plus": [{"kwh": 50.7, "source": "manufacturer"}, {"kwh": 63.2, "source": "manufacturer"}, {"kwh": 68.3, "source": "manufacturer"}]
+    },
+    "Alpine": {
+      "A290": [{"kwh": 52, "wltp_km": [380, 380], "source": "wikipedia"}]
+    },
+    "Audi": {
+      "Q4 e-tron": [{"kwh": 48, "wltp_km": [341, 349], "source": "open-ev-data-dataset"}, {"kwh": 73, "wltp_km": [488, 534], "source": "open-ev-data-dataset"}],
+      "Q6 e-tron": [{"kwh": 94.9, "wltp_km": [598, 640], "source": "open-ev-data-dataset"}],
+      "Q8 e-tron": [{"kwh": 89, "wltp_km": [491, 505], "source": "open-ev-data-dataset"}, {"kwh": 100, "wltp_km": [582, 600], "source": "open-ev-data-dataset"}],
+      "e-tron GT": [{"kwh": 85, "wltp_km": [472, 488], "source": "open-ev-data-dataset"}]
+    },
+    "BMW": {
+      "i4": [{"kwh": 67.1, "wltp_km": [483, 492], "source": "open-ev-data-dataset"}, {"kwh": 81.3, "wltp_km": [510, 598], "source": "open-ev-data-dataset"}],
+      "i5": [{"kwh": 81.2, "wltp_km": [512, 582], "source": "open-ev-data-dataset"}],
+      "i7": [{"kwh": 101.7, "wltp_km": [560, 625], "source": "open-ev-data-dataset"}],
+      "iX": [{"kwh": 71, "wltp_km": [425, 425], "source": "open-ev-data-dataset"}, {"kwh": 105.2, "wltp_km": [561, 630], "source": "open-ev-data-dataset"}],
+      "iX1": [{"kwh": 64.7, "wltp_km": [438, 438], "source": "open-ev-data-dataset"}],
+      "iX2": [{"kwh": 64.7, "wltp_km": [449, 449], "source": "open-ev-data-dataset"}],
+      "iX3": [{"kwh": 74, "wltp_km": [461, 461], "source": "open-ev-data-dataset"}, {"kwh": 108, "wltp_km": [800, 800], "source": "wikipedia"}]
+    },
+    "BYD": {
+      "Atto 2": [{"kwh": 45.1, "wltp_km": [312, 312], "source": "wikipedia"}, {"kwh": 51.1, "wltp_km": [344, 344], "source": "wikipedia"}, {"kwh": 64, "wltp_km": [430, 430], "source": "wikipedia"}],
+      "Atto 3": [{"kwh": 49.9, "wltp_km": [345, 345], "source": "wikipedia"}, {"kwh": 60.5, "wltp_km": [420, 420], "source": "wikipedia"}, {"kwh": 74.8, "wltp_km": [470, 510], "source": "wikipedia"}],
+      "Dolphin": [{"kwh": 44.9, "wltp_km": [310, 340], "source": "open-ev-data-dataset"}, {"kwh": 60.5, "wltp_km": [427, 427], "source": "open-ev-data-dataset"}],
+      "Han": [{"kwh": 85.4, "wltp_km": [521, 521], "source": "open-ev-data-dataset"}],
+      "Seal": [{"kwh": 61.4, "wltp_km": [460, 460], "source": "open-ev-data-dataset"}, {"kwh": 82.5, "wltp_km": [520, 570], "source": "open-ev-data-dataset"}],
+      "Seal U": [{"kwh": 71.8, "source": "wikipedia"}, {"kwh": 87, "wltp_km": [500, 500], "source": "wikipedia"}],
+      "Sealion 6 DM-i": [{"kwh": 18.3, "source": "wikipedia"}, {"kwh": 26.6, "source": "wikipedia"}],
+      "Sealion 7": [{"kwh": 71.8, "wltp_km": [405, 405], "source": "wikipedia"}, {"kwh": 82.6, "wltp_km": [456, 482], "source": "wikipedia"}, {"kwh": 91.3, "wltp_km": [502, 550], "source": "wikipedia"}],
+      "Tang": [{"kwh": 108.8, "wltp_km": [530, 530], "source": "open-ev-data-dataset"}]
+    },
+    "CUPRA": {
+      "Born": [{"kwh": 58, "wltp_km": [420, 430], "source": "open-ev-data-dataset"}, {"kwh": 77, "wltp_km": [540, 550], "source": "open-ev-data-dataset"}],
+      "Tavascan": [{"kwh": 77, "wltp_km": [440, 455], "source": "open-ev-data-dataset"}]
+    },
+    "Citroën": {
+      "ë-Berlingo": [{"kwh": 46, "wltp_km": [275, 275], "source": "open-ev-data-dataset"}],
+      "ë-C3": [{"kwh": 26, "wltp_km": [200, 200], "source": "open-ev-data-dataset"}, {"kwh": 42, "wltp_km": [320, 320], "source": "open-ev-data-dataset"}],
+      "ë-C4": [{"kwh": 46, "wltp_km": [350, 350], "source": "open-ev-data-dataset"}],
+      "ë-C4 X": [{"kwh": 46, "wltp_km": [360, 360], "source": "open-ev-data-dataset"}],
+      "ë-SpaceTourer": [{"kwh": 46, "wltp_km": [230, 230], "source": "open-ev-data-dataset"}]
+    },
+    "Dacia": {
+      "Spring": [{"kwh": 24.3, "wltp_km": [220, 220], "source": "open-ev-data-dataset"}, {"kwh": 26.8, "wltp_km": [230, 230], "source": "open-ev-data-dataset"}]
+    },
+    "Deepal": {
+      "S07": [{"kwh": 66.8, "source": "manufacturer"}, {"kwh": 80, "source": "manufacturer"}]
+    },
+    "Fiat": {
+      "500e": [{"kwh": 37.3, "wltp_km": [320, 320], "source": "open-ev-data-dataset"}],
+      "600e": [{"kwh": 51, "wltp_km": [400, 400], "source": "open-ev-data-dataset"}],
+      "Grande Panda": [{"kwh": 44, "wltp_km": [320, 320], "source": "wikipedia"}]
+    },
+    "Ford": {
+      "Capri": [{"kwh": 72, "wltp_km": [600, 600], "source": "open-ev-data-dataset"}],
+      "Explorer": [{"kwh": 75, "wltp_km": [500, 500], "source": "open-ev-data-dataset"}],
+      "Mustang Mach-E": [{"kwh": 70, "wltp_km": [513, 513], "source": "open-ev-data-dataset"}, {"kwh": 82, "wltp_km": [490, 600], "source": "open-ev-data-dataset"}, {"kwh": 91, "wltp_km": [610, 610], "source": "open-ev-data-dataset"}],
+      "Puma Gen-E": [{"kwh": 51, "wltp_km": [376, 376], "source": "open-ev-data-dataset"}]
+    },
+    "Geely": {
+      "EX2": [{"kwh": 35, "source": "manufacturer"}, {"kwh": 39.4, "source": "manufacturer"}, {"kwh": 47, "source": "manufacturer"}],
+      "EX5": [{"kwh": 49.5, "wltp_km": [345, 345], "source": "wikipedia"}, {"kwh": 60.2, "wltp_km": [425, 425], "source": "wikipedia"}, {"kwh": 68.4, "source": "wikipedia"}]
+    },
+    "Hyundai": {
+      "IONIQ (2016-2022)": [{"kwh": 28, "source": "wikipedia"}, {"kwh": 38.3, "wltp_km": [310, 311], "source": "wikipedia"}],
+      "IONIQ 3": [{"kwh": 42.2, "source": "manufacturer"}, {"kwh": 61, "source": "manufacturer"}],
+      "IONIQ 5": [{"kwh": 58, "wltp_km": [360, 384], "source": "wikipedia"}, {"kwh": 63, "source": "wikipedia"}, {"kwh": 72.6, "wltp_km": [430, 507], "source": "wikipedia"}, {"kwh": 77.4, "source": "wikipedia"}, {"kwh": 84, "wltp_km": [448, 448], "source": "wikipedia"}],
+      "IONIQ 6": [{"kwh": 50, "wltp_km": [429, 429], "source": "open-ev-data-dataset"}, {"kwh": 72.6, "wltp_km": [583, 614], "source": "open-ev-data-dataset"}],
+      "IONIQ 9": [{"kwh": 110.3, "wltp_km": [620, 620], "source": "open-ev-data-dataset"}],
+      "Inster": [{"kwh": 42, "wltp_km": [300, 300], "source": "wikipedia"}, {"kwh": 49, "wltp_km": [355, 355], "source": "wikipedia"}],
+      "Kona Electric": [{"kwh": 39.2, "wltp_km": [305, 305], "source": "open-ev-data-dataset"}, {"kwh": 48.4, "source": "wikipedia"}, {"kwh": 64, "wltp_km": [484, 484], "source": "open-ev-data-dataset"}, {"kwh": 65.4, "wltp_km": [490, 490], "source": "wikipedia"}]
+    },
+    "Jaecoo": {
+      "5 EV": [{"kwh": 58.9, "source": "manufacturer"}],
+      "6 EV": [{"kwh": 50.6, "source": "manufacturer"}, {"kwh": 69.8, "source": "manufacturer"}]
+    },
+    "Jaguar": {
+      "I-PACE": [{"kwh": 84.7, "wltp_km": [470, 470], "source": "open-ev-data-dataset"}]
+    },
+    "Jeep": {
+      "Avenger Electric": [{"kwh": 54, "wltp_km": [400, 400], "source": "wikipedia"}]
+    },
+    "KGM": {
+      "Torres EVX": [{"kwh": 73.4, "source": "wikipedia"}]
+    },
+    "Kia": {
+      "EV2": [{"kwh": 42.2, "source": "manufacturer"}, {"kwh": 61, "source": "manufacturer"}],
+      "EV3": [{"kwh": 58.3, "source": "wikipedia"}, {"kwh": 81.4, "wltp_km": [600, 600], "source": "wikipedia"}],
+      "EV4": [{"kwh": 58.3, "source": "wikipedia"}],
+      "EV5": [{"kwh": 64.2, "source": "manufacturer"}, {"kwh": 81.4, "source": "manufacturer"}, {"kwh": 88.1, "source": "manufacturer"}],
+      "EV6": [{"kwh": 58, "source": "wikipedia"}, {"kwh": 77.4, "source": "wikipedia"}, {"kwh": 84, "source": "wikipedia"}],
+      "EV9": [{"kwh": 76.1, "source": "wikipedia"}, {"kwh": 99.8, "wltp_km": [541, 541], "source": "wikipedia"}],
+      "Niro EV": [{"kwh": 39.2, "wltp_km": [288, 288], "source": "wikipedia"}, {"kwh": 64, "wltp_km": [455, 455], "source": "wikipedia"}, {"kwh": 64.8, "wltp_km": [463, 463], "source": "wikipedia"}]
+    },
+    "Leapmotor": {
+      "C10": [{"kwh": 69.9, "wltp_km": [420, 420], "source": "open-ev-data-dataset"}],
+      "T03": [{"kwh": 36.5, "source": "wikipedia"}, {"kwh": 37.3, "source": "wikipedia"}]
+    },
+    "Lexus": {
+      "RZ": [{"kwh": 65.1, "wltp_km": [470, 470], "source": "open-ev-data-dataset"}]
+    },
+    "Lotus": {
+      "Eletre": [{"kwh": 100, "wltp_km": [600, 600], "source": "open-ev-data-dataset"}]
+    },
+    "MG": {
+      "Cyberster": [{"kwh": 73, "source": "open-ev-data-dataset"}],
+      "MG4": [{"kwh": 50.8, "wltp_km": [350, 350], "source": "wikipedia"}, {"kwh": 61.7, "wltp_km": [385, 450], "source": "wikipedia"}, {"kwh": 74.4, "wltp_km": [520, 520], "source": "wikipedia"}],
+      "MGS5 / S5 EV": [{"kwh": 49.1, "source": "wikipedia"}, {"kwh": 62, "wltp_km": [446, 446], "source": "wikipedia"}],
+      "ZS EV": [{"kwh": 44.5, "source": "wikipedia"}, {"kwh": 51.1, "source": "wikipedia"}, {"kwh": 72.6, "source": "wikipedia"}]
+    },
+    "MINI": {
+      "Aceman": [{"kwh": 42.5, "source": "wikipedia"}, {"kwh": 54.2, "source": "wikipedia"}],
+      "Cooper E / SE": [{"kwh": 28.9, "wltp_km": [234, 234], "source": "open-ev-data-dataset"}, {"kwh": 40.7, "source": "wikipedia"}, {"kwh": 54.2, "source": "wikipedia"}],
+      "Countryman E / SE": [{"kwh": 64.7, "wltp_km": [432, 462], "source": "open-ev-data-dataset"}]
+    },
+    "Maserati": {
+      "GranTurismo Folgore": [{"kwh": 83, "wltp_km": [450, 450], "source": "open-ev-data-dataset"}],
+      "Grecale Folgore": [{"kwh": 96, "wltp_km": [500, 500], "source": "open-ev-data-dataset"}]
+    },
+    "Mazda": {
+      "MX-30": [{"kwh": 35.5, "wltp_km": [200, 200], "source": "wikipedia"}]
+    },
+    "Mercedes-Benz": {
+      "CLA EQ": [{"kwh": 58, "source": "wikipedia"}, {"kwh": 85, "source": "wikipedia"}],
+      "EQA": [{"kwh": 66.5, "wltp_km": [395, 426], "source": "open-ev-data-dataset"}],
+      "EQB": [{"kwh": 66.5, "wltp_km": [385, 419], "source": "open-ev-data-dataset"}],
+      "EQC": [{"kwh": 80, "wltp_km": [415, 417], "source": "wikipedia"}],
+      "EQE": [{"kwh": 90.6, "wltp_km": [526, 645], "source": "open-ev-data-dataset"}],
+      "EQE SUV": [{"kwh": 90.6, "wltp_km": [488, 550], "source": "open-ev-data-dataset"}],
+      "EQS": [{"kwh": 107.8, "wltp_km": [586, 784], "source": "open-ev-data-dataset"}, {"kwh": 118, "wltp_km": [601, 799], "source": "open-ev-data-dataset"}],
+      "EQS SUV": [{"kwh": 107.8, "wltp_km": [488, 660], "source": "open-ev-data-dataset"}, {"kwh": 118, "wltp_km": [503, 675], "source": "open-ev-data-dataset"}],
+      "EQV": [{"kwh": 60, "source": "open-ev-data-dataset"}, {"kwh": 90, "wltp_km": [365, 365], "source": "open-ev-data-dataset"}],
+      "GLC 300 e / 400 e": [{"kwh": 31.2, "source": "manufacturer"}]
+    },
+    "Neta": {
+      "V-II": [{"kwh": 36.1, "source": "manufacturer"}]
+    },
+    "Nissan": {
+      "Ariya": [{"kwh": 63, "wltp_km": [430, 430], "source": "open-ev-data-dataset"}, {"kwh": 87, "wltp_km": [470, 500], "source": "open-ev-data-dataset"}],
+      "Leaf (2018-2024)": [{"kwh": 39, "wltp_km": [270, 274], "source": "wikipedia"}, {"kwh": 59, "wltp_km": [385, 385], "source": "open-ev-data-dataset"}]
+    },
+    "Omoda": {
+      "E5 / C5 EV": [{"kwh": 50.6, "source": "wikipedia"}, {"kwh": 58.9, "wltp_km": [430, 430], "source": "wikipedia"}, {"kwh": 61.1, "source": "wikipedia"}]
+    },
+    "Opel": {
+      "Frontera Electric": [{"kwh": 44.2, "source": "manufacturer"}]
+    },
+    "Peugeot": {
+      "e-2008": [{"kwh": 46, "wltp_km": [345, 345], "source": "open-ev-data-dataset"}, {"kwh": 50, "wltp_km": [406, 406], "source": "open-ev-data-dataset"}],
+      "e-208": [{"kwh": 46, "wltp_km": [362, 362], "source": "open-ev-data-dataset"}, {"kwh": 50, "wltp_km": [400, 410], "source": "open-ev-data-dataset"}],
+      "e-3008": [{"kwh": 73, "wltp_km": [490, 525], "source": "open-ev-data-dataset"}, {"kwh": 96.9, "wltp_km": [700, 701], "source": "open-ev-data-dataset"}],
+      "e-308": [{"kwh": 54, "source": "wikipedia"}],
+      "e-5008": [{"kwh": 73, "wltp_km": [467, 500], "source": "open-ev-data-dataset"}, {"kwh": 96.9, "wltp_km": [668, 668], "source": "open-ev-data-dataset"}]
+    },
+    "Polestar": {
+      "2": [{"kwh": 67, "wltp_km": [440, 440], "source": "open-ev-data-dataset"}, {"kwh": 75, "wltp_km": [540, 540], "source": "open-ev-data-dataset"}],
+      "3": [{"kwh": 107, "wltp_km": [610, 610], "source": "open-ev-data-dataset"}],
+      "4": [{"kwh": 100, "wltp_km": [600, 600], "source": "open-ev-data-dataset"}]
+    },
+    "Porsche": {
+      "Macan Electric": [{"kwh": 95, "wltp_km": [591, 613], "source": "open-ev-data-dataset"}],
+      "Taycan": [{"kwh": 71, "wltp_km": [431, 431], "source": "open-ev-data-dataset"}, {"kwh": 83.7, "wltp_km": [440, 555], "source": "open-ev-data-dataset"}]
+    },
+    "Renault": {
+      "4 E-Tech": [{"kwh": 40, "wltp_km": [300, 300], "source": "open-ev-data-dataset"}, {"kwh": 52, "wltp_km": [400, 400], "source": "open-ev-data-dataset"}],
+      "5 E-Tech": [{"kwh": 40, "wltp_km": [300, 300], "source": "open-ev-data-dataset"}, {"kwh": 52, "wltp_km": [400, 400], "source": "open-ev-data-dataset"}],
+      "Kangoo E-Tech": [{"kwh": 45, "wltp_km": [300, 300], "source": "open-ev-data-dataset"}],
+      "Megane E-Tech": [{"kwh": 40, "wltp_km": [300, 300], "source": "open-ev-data-dataset"}, {"kwh": 60, "wltp_km": [470, 470], "source": "open-ev-data-dataset"}],
+      "Scenic E-Tech": [{"kwh": 60, "wltp_km": [430, 430], "source": "open-ev-data-dataset"}, {"kwh": 87, "wltp_km": [620, 620], "source": "open-ev-data-dataset"}],
+      "Zoe": [{"kwh": 22, "source": "wikipedia"}, {"kwh": 41, "wltp_km": [300, 300], "source": "wikipedia"}, {"kwh": 52, "wltp_km": [385, 395], "source": "wikipedia"}]
+    },
+    "Skoda": {
+      "Elroq": [{"kwh": 77, "wltp_km": [550, 581], "source": "open-ev-data-dataset"}],
+      "Enyaq": [{"kwh": 58, "wltp_km": [400, 410], "source": "open-ev-data-dataset"}, {"kwh": 77, "wltp_km": [480, 570], "source": "open-ev-data-dataset"}]
+    },
+    "Suzuki": {
+      "e Vitara": [{"kwh": 49, "source": "wikipedia"}, {"kwh": 61, "wltp_km": [426, 426], "source": "wikipedia"}]
+    },
+    "Tesla": {
+      "Model 3": [{"kwh": 57, "wltp_km": [554, 554], "source": "open-ev-data-dataset"}, {"kwh": 75, "wltp_km": [678, 678], "source": "open-ev-data-dataset"}, {"kwh": 79, "wltp_km": [528, 528], "source": "open-ev-data-dataset"}],
+      "Model Y": [{"kwh": 60, "wltp_km": [430, 455], "source": "wikipedia"}, {"kwh": 75, "wltp_km": [600, 600], "source": "open-ev-data-dataset"}, {"kwh": 79, "wltp_km": [514, 719], "source": "open-ev-data-dataset"}]
+    },
+    "Togg": {
+      "T10F": [{"kwh": 52.4, "wltp_km": [350, 350], "source": "wikipedia"}, {"kwh": 88.5, "wltp_km": [623, 623], "source": "wikipedia"}],
+      "T10X": [{"kwh": 52.4, "wltp_km": [314, 314], "source": "wikipedia"}, {"kwh": 88.5, "wltp_km": [523, 523], "source": "wikipedia"}]
+    },
+    "Toyota": {
+      "bZ4X": [{"kwh": 71.4, "wltp_km": [470, 516], "source": "open-ev-data-dataset"}]
+    },
+    "Volkswagen": {
+      "ID. Buzz": [{"kwh": 77, "wltp_km": [423, 423], "source": "open-ev-data-dataset"}],
+      "ID.3": [{"kwh": 58, "wltp_km": [428, 428], "source": "open-ev-data-dataset"}, {"kwh": 77, "wltp_km": [559, 600], "source": "open-ev-data-dataset"}],
+      "ID.4": [{"kwh": 77, "wltp_km": [480, 520], "source": "open-ev-data-dataset"}],
+      "ID.5": [{"kwh": 77, "wltp_km": [480, 520], "source": "open-ev-data-dataset"}],
+      "ID.7": [{"kwh": 86, "wltp_km": [700, 700], "source": "open-ev-data-dataset"}]
+    },
+    "Volvo": {
+      "C40 / EC40": [{"kwh": 69, "wltp_km": [415, 485], "source": "wikipedia"}, {"kwh": 78, "wltp_km": [444, 444], "source": "wikipedia"}, {"kwh": 82, "wltp_km": [549, 578], "source": "wikipedia"}],
+      "ES90": [{"kwh": 88, "wltp_km": [650, 650], "source": "wikipedia"}, {"kwh": 102, "wltp_km": [700, 700], "source": "wikipedia"}],
+      "EX30": [{"kwh": 49, "wltp_km": [344, 344], "source": "open-ev-data-dataset"}, {"kwh": 66, "wltp_km": [460, 480], "source": "open-ev-data-dataset"}],
+      "EX90": [{"kwh": 107, "wltp_km": [600, 600], "source": "open-ev-data-dataset"}],
+      "XC40 Recharge / EX40": [{"kwh": 69, "wltp_km": [425, 474], "source": "wikipedia"}, {"kwh": 78, "wltp_km": [418, 418], "source": "wikipedia"}, {"kwh": 82, "wltp_km": [536, 569], "source": "wikipedia"}]
+    },
+    "Voyah": {
+      "Free": [{"kwh": 100, "wltp_km": [500, 500], "source": "open-ev-data-dataset"}]
+    },
+    "XPeng": {
+      "G6": [{"kwh": 66, "wltp_km": [435, 435], "source": "wikipedia"}, {"kwh": 80.8, "wltp_km": [525, 525], "source": "wikipedia"}, {"kwh": 87.5, "wltp_km": [570, 570], "source": "wikipedia"}],
+      "G9": [{"kwh": 78.2, "wltp_km": [460, 460], "source": "wikipedia"}, {"kwh": 79, "wltp_km": [502, 502], "source": "wikipedia"}, {"kwh": 93.1, "wltp_km": [585, 585], "source": "wikipedia"}, {"kwh": 98, "wltp_km": [570, 570], "source": "wikipedia"}]
+    },
+    "Zeekr": {
+      "001": [{"kwh": 95, "wltp_km": [606, 606], "source": "open-ev-data-dataset"}],
+      "7X": [{"kwh": 72, "wltp_km": [495, 495], "source": "open-ev-data-dataset"}, {"kwh": 95, "wltp_km": [640, 640], "source": "open-ev-data-dataset"}],
+      "X": [{"kwh": 62, "wltp_km": [440, 440], "source": "open-ev-data-dataset"}]
+    },
+    "smart": {
+      "#1": [{"kwh": 62, "wltp_km": [440, 440], "source": "open-ev-data-dataset"}],
+      "#3": [{"kwh": 62, "wltp_km": [440, 440], "source": "open-ev-data-dataset"}],
+      "#5": [{"kwh": 74, "source": "wikipedia"}, {"kwh": 94, "source": "wikipedia"}]
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "updated": "2026-12-22",
+ "operators": [
+  {
+   "id": "otopriz",
+   "name": "Otopriz",
+   "aliases": [
+    "Otopriz (Türkiye)"
+   ],
+   "currency": "TRY",
+   "source": "https://otopriz.com.tr/uyelik-ve-tarifeler",
+   "checked": "2026-12-22",
+   "validFrom": "2026-01-20",
+   "ac": [
+    {
+     "min": 7.92,
+     "max": 9.9
+    }
+   ],
+   "dc": [
+    {
+     "min": 9.73,
+     "max": 13.9
+    }
+   ]
+  },
+  {
+   "id": "trugo",
+   "name": "Trugo",
+   "aliases": [
+    "Trugo (TR)"
+   ],
+   "currency": "TRY",
+   "source": "https://trugo.com.tr/price",
+   "checked": "2026-12-21",
+   "ac": [
+    {
+     "min": 9.95,
+     "max": 9.95
+    }
+   ],
+   "dc": [
+    {
+     "min": 12.0,
+     "max": 14.98
+    }
+   ]
+  },
+  {
+   "id": "zes",
+   "name": "ZES",
+   "aliases": [],
+   "currency": "TRY",
+   "source": "https://zes.net/tr/fiyatlandirma",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 10.99,
+     "max": 10.99
+    }
+   ],
+   "dc": [
+    {
+     "min": 12.99,
+     "max": 16.49
+    }
+   ]
+  },
+  {
+   "id": "powersarj",
+   "name": "Powerşarj",
+   "aliases": [],
+   "currency": "TRY",
+   "source": "https://powersarj.com/fiyatlandirma/",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 9.9,
+     "max": 9.9
+    }
+   ],
+   "dc": [
+    {
+     "min": 10.9,
+     "max": 10.9
+    }
+   ]
+  },
+  {
+   "id": "wat",
+   "name": "WAT Mobilite",
+   "aliases": [],
+   "currency": "TRY",
+   "source": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
+   "checked": "2026-12-22",
+   "validFrom": "2026-10-08",
+   "ac": [
+    {
+     "min": 9.99,
+     "max": 10.99
+    }
+   ],
+   "dc": [
+    {
+     "min": 11.99,
+     "max": 14.49
+    }
+   ]
+  },
+  {
+   "id": "tora",
+   "name": "ToraŞarj",
+   "aliases": [
+    "ToraŞarj (TR)"
+   ],
+   "currency": "TRY",
+   "source": "https://torasarj.com/fiyatlar/",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 9.99,
+     "max": 9.99
+    }
+   ],
+   "dc": [
+    {
+     "min": 13.49,
+     "max": 13.49
+    }
+   ]
+  },
+  {
+   "id": "fixcharge",
+   "name": "FixCharge",
+   "aliases": [
+    "FixCharge (TR)"
+   ],
+   "currency": "TRY",
+   "source": "https://www.fixcharge.io/fiyatlar",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 9.98,
+     "max": 9.98
+    }
+   ],
+   "dc": [
+    {
+     "min": 14.98,
+     "max": 14.98
+    }
+   ]
+  },
+  {
+   "id": "enyakit",
+   "name": "En Yakıt",
+   "aliases": [
+    "En Yakıt (TR)"
+   ],
+   "currency": "TRY",
+   "source": "https://enyakit.com.tr/ucretlendirme",
+   "checked": "2026-12-22",
+   "dc": [
+    {
+     "min": 14.9,
+     "max": 14.9
+    }
+   ]
+  },
+  {
+   "id": "voltrun",
+   "name": "Voltrun",
+   "aliases": [],
+   "currency": "TRY",
+   "source": "https://www.voltrun.com/tr/tarifeler",
+   "checked": "2026-12-22",
+   "validFrom": "2026-01-14",
+   "ac": [
+    {
+     "min": 9.9,
+     "max": 9.9
+    }
+   ],
+   "dc": [
+    {
+     "min": 12.9,
+     "max": 12.9
+    }
+   ]
+  },
+  {
+   "id": "lumicle",
+   "name": "Lumicle",
+   "aliases": [
+    "Lumicle (TR)"
+   ],
+   "currency": "TRY",
+   "source": "https://lumicle.com.tr",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 9.99,
+     "max": 9.99
+    }
+   ],
+   "dc": [
+    {
+     "min": 13.49,
+     "max": 13.49
+    }
+   ]
+  },
+  {
+   "id": "otojet",
+   "name": "Otojet",
+   "aliases": [],
+   "currency": "TRY",
+   "source": "https://www.oto-jet.com.tr/fiyatlarimiz",
+   "checked": "2026-12-21",
+   "ac": [
+    {
+     "min": 10.99,
+     "max": 10.99
+    }
+   ],
+   "dc": [
+    {
+     "min": 15.49,
+     "max": 15.49
+    }
+   ]
+  },
+  {
+   "id": "rst",
+   "name": "RST Charge Point",
+   "aliases": [],
+   "currency": "TRY",
+   "source": "https://rstchargepoint.com",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 5.9,
+     "max": 5.9
+    }
+   ],
+   "dc": [
+    {
+     "min": 13.99,
+     "max": 13.99
+    }
+   ]
+  },
+  {
+   "id": "pluz",
+   "name": "EV Station PluZ",
+   "aliases": [
+    "EV Station PluZ (PTT/OR)",
+    "Plux"
+   ],
+   "currency": "THB",
+   "source": "https://www.ev-roads.com/content/38606/",
+   "checked": "2026-12-22",
+   "validFrom": "2026-09-01",
+   "timeOfUse": true,
+   "dc": [
+    {
+     "min": 6.1,
+     "max": 7.4,
+     "maxKw": 180
+    },
+    {
+     "min": 6.4,
+     "max": 7.7,
+     "maxKw": 200
+    },
+    {
+     "min": 6.6,
+     "max": 7.9
+    }
+   ]
+  },
+  {
+   "id": "peavolta",
+   "name": "PEA VOLTA",
+   "aliases": [
+    "PEA Volta"
+   ],
+   "currency": "THB",
+   "source": "https://www.nationtv.tv/pr-news/business/pr-news/378976839",
+   "checked": "2026-12-22",
+   "validFrom": "2026-05-01",
+   "timeOfUse": true,
+   "dc": [
+    {
+     "min": 4.9,
+     "max": 5.9,
+     "maxKw": 25
+    },
+    {
+     "min": 5.9,
+     "max": 6.9,
+     "maxKw": 180
+    },
+    {
+     "min": 6.9,
+     "max": 7.9
+    }
+   ]
+  },
+  {
+   "id": "elex",
+   "name": "EleX by EGAT",
+   "aliases": [],
+   "currency": "THB",
+   "source": "https://egatev.egat.co.th/our-services/elexa/",
+   "checked": "2026-12-22",
+   "ac": [
+    {
+     "min": 5.5,
+     "max": 7.5
+    }
+   ],
+   "dc": [
+    {
+     "min": 6.5,
+     "max": 7.5
+    }
+   ]
+  }
+ ]
+}

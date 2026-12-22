@@ -1,0 +1,90 @@
+name: Update prices
+
+# Every Monday 02:00 UTC (05:00 in Turkey): reads the operators' tariff pages
+# and commits the new price list, which the app downloads at launch.
+# When a price can't be read, the "fiyat-servisi" issue is opened or commented
+# on, and GitHub emails its assignee.
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send a test alert instead of updating prices"
+        type: boolean
+        default: false
+  # A change to the price reader is tried on the real pages, nothing is saved.
+  push:
+    paths:
+      - "update_prices.py"
+      - "test_update_prices.py"
+      - ".github/workflows/update-prices.yml"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-prices-${{ github.ref }}
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Test the price reader
+        run: python3 test_update_prices.py
+
+      - name: Read the tariff pages
+        if: ${{ !inputs.test_alert }}
+        run: |
+          python3 update_prices.py --report "$RUNNER_TEMP/report.md" \
+            ${{ github.event_name == 'push' && '--dry-run' || '' }} | tee out.txt
+          echo "::notice title=Prices::$(sed 's/%/%25/g' out.txt | awk 'BEGIN{ORS="%0A"}{print}')"
+          rm out.txt
+
+      - name: Commit the price list
+        if: ${{ github.event_name != 'push' && !inputs.test_alert }}
+        run: |
+          git diff --quiet -- prices.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Weekly price update" -- prices.json
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: Alert by issue (GitHub emails the assignee)
+        if: ${{ !cancelled() && github.event_name != 'push' }}
+        env:
+          JOB_STATUS: ${{ job.status }}
+          TEST_ALERT: ${{ inputs.test_alert }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="$RUNNER_TEMP/body.md"
+          report="$RUNNER_TEMP/report.md"
+          open=$(gh issue list --label fiyat-servisi --state open --json number --jq '.[0].number // empty')
+          if [ "$TEST_ALERT" = true ]; then
+            printf 'Bu bir denemedir. Fiyat servisi bir fiyatı okuyamadığında böyle bir bildirim gelecek.\n' > "$body"
+          elif [ "$JOB_STATUS" = failure ]; then
+            printf 'Fiyat servisi bu hafta tamamlanamadı. Uygulama son bilinen fiyatları göstermeye devam ediyor.\n\n' > "$body"
+            [ -f "$report" ] && cat "$report" >> "$body"
+          elif [ -f "$report" ]; then
+            { printf 'Bu fiyatlar okunamadı. Uygulama son bilinen fiyatı ve tarihini göstermeye devam ediyor.\n\n'; cat "$report"; } > "$body"
+          else
+            [ -n "$open" ] && gh issue close "$open" --comment "Bütün fiyatlar yeniden okundu."
+            exit 0
+          fi
+          printf '\n[Çalışma ayrıntısı](%s)\n' "$RUN_URL" >> "$body"
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$body"
+          else
+            gh label create fiyat-servisi --color FBCA04 --description "Haftalık fiyat servisi" --force
+            gh issue create --title "Fiyat servisi: okunamayan fiyatlar" --label fiyat-servisi \
+              --assignee "$GITHUB_REPOSITORY_OWNER" --body-file "$body"
+          fi

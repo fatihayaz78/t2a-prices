@@ -4,16 +4,15 @@
 Plain page reading with one pattern per price, no AI. A page is read only if
 its robots.txt allows it. Whenever something is unclear (page unreachable,
 pattern not found, implausible change) the operator's last price stays with
-its old date, and the operator is listed in the report.
+its old date, and the operator is listed in status.md.
 
-  python3 update_prices.py [--dry-run] [--report report.md]
-
-The report file is written only when something needs a person.
+  python3 update_prices.py [--dry-run]
 """
 
 import argparse
 import datetime
 import html
+import http.client
 import json
 import re
 import time
@@ -24,6 +23,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 PRICES = Path(__file__).resolve().parent / "prices.json"
+STATUS = PRICES.with_name("status.md")
 USER_AGENT = "T2APriceBot/1.0"
 TIMEOUT = 30
 
@@ -189,7 +189,7 @@ def update(data, today, fetch_text):
             problem(str(e))
         except urllib.error.HTTPError as e:
             problem(f"sayfa açılmadı (HTTP {e.code})")
-        except OSError:
+        except (OSError, http.client.HTTPException):
             problem("sayfaya ulaşılamadı")
         else:
             read.append(op["name"])
@@ -211,7 +211,6 @@ def fetch_text(url):
 def main():
     args = argparse.ArgumentParser()
     args.add_argument("--dry-run", action="store_true")
-    args.add_argument("--report", type=Path)
     args = args.parse_args()
 
     data = json.loads(PRICES.read_text("utf-8"))
@@ -220,12 +219,18 @@ def main():
         PRICES.write_text(
             json.dumps(data, ensure_ascii=False, indent=1) + "\n", "utf-8"
         )
-    print(f"{len(read)}/{len(PATTERNS)} operatör okundu")
+    summary = f"{len(read)}/{len(PATTERNS)} operatör okundu"
+    if not args.dry_run:
+        STATUS.write_text(
+            f"# Son kontrol: {datetime.date.today()}\n\n{summary}.\n\n"
+            + ("\n".join(problems) or "Sorun yok.")
+            + "\n",
+            "utf-8",
+        )
+    print(summary)
     print("\n".join(["Değişen fiyatlar:", *changes] if changes else ["Fiyat değişmedi"]))
     if problems:
         print("\n".join(["Sorunlar:", *problems]))
-        if args.report:
-            args.report.write_text("\n".join(problems) + "\n", "utf-8")
 
 
 if __name__ == "__main__":

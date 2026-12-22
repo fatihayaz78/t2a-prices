@@ -33,7 +33,7 @@
    ],
    "currency": "TRY",
    "source": "https://trugo.com.tr/price",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "ac": [
     {
      "min": 9.95,
@@ -217,7 +217,7 @@
    "aliases": [],
    "currency": "TRY",
    "source": "https://www.oto-jet.com.tr/fiyatlarimiz",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "ac": [
     {
      "min": 10.99,

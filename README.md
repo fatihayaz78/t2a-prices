@@ -9,3 +9,13 @@ Published EV charging tariffs per operator (Turkey and Thailand), shown as **est
 Operators that are not in the script are updated by hand: change the price, its `checked` date and the `updated` date at the top, then run `python3 test_update_prices.py`.
 
 Are you an operator and want a price corrected or removed? Please open an issue.
+
+## Batteries and ranges
+
+`batteries.json` lists battery capacities (kWh) and published WLTP ranges per car model, edited by hand. The app uses it for the estimated full-charge cost and range. Every row names its source:
+
+- `open-ev-data-dataset`: [open-ev-data/open-ev-data-dataset](https://github.com/open-ev-data/open-ev-data-dataset), under CDLA-Permissive-2.0 ([LICENSE-batteries.txt](LICENSE-batteries.txt)). Some capacities are rounded or merged.
+- `wikipedia`: figures from the model's page on [English Wikipedia](https://en.wikipedia.org).
+- `manufacturer`: capacities from pages of makers, dealers or Wikipedia.
+
+A row without `wltp_km` has no range we could confirm. Ranges are never calculated. After an edit, change the `updated` date at the top; the app ignores an older list.

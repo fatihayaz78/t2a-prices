@@ -60,10 +60,10 @@ jobs:
           git push origin "HEAD:$GITHUB_REF_NAME"
 
       - name: Alert by issue (GitHub emails the assignee)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && github.event_name != 'push' }}
         env:
           JOB_STATUS: ${{ job.status }}
-          TEST_ALERT: true
+          TEST_ALERT: ${{ inputs.test_alert }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           body="$RUNNER_TEMP/body.md"

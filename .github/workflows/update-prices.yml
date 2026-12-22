@@ -45,12 +45,12 @@ jobs:
         if: ${{ !inputs.test_alert }}
         run: |
           python3 update_prices.py --report "$RUNNER_TEMP/report.md" \
-            ${{ false && '--dry-run' || '' }} | tee out.txt
+            ${{ github.event_name == 'push' && '--dry-run' || '' }} | tee out.txt
           echo "::notice title=Prices::$(sed 's/%/%25/g' out.txt | awk 'BEGIN{ORS="%0A"}{print}')"
           rm out.txt
 
       - name: Commit the price list
-        if: ${{ !inputs.test_alert }}
+        if: ${{ github.event_name != 'push' && !inputs.test_alert }}
         run: |
           git diff --quiet -- prices.json && exit 0
           git config user.name "github-actions[bot]"

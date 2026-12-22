@@ -18,4 +18,4 @@ Are you an operator and want a price corrected or removed? Please open an issue.
 - `wikipedia`: figures from the model's page on [English Wikipedia](https://en.wikipedia.org).
 - `manufacturer`: capacities from pages of makers, dealers or Wikipedia.
 
-A row without `wltp_km` has no range we could confirm. Ranges are never calculated. After an edit, change the `updated` date at the top; the app ignores an older list.
+A row without `wltp_km` has no range we could confirm. Ranges are never calculated. `ac_kw`, `dc_kw` and `dc_time` (minutes between two charge levels, as published) follow the same rule: they are left out where they are unknown or where sources disagree; `charging_source` names their source. After an edit, change the `updated` date at the top; the app ignores an older list.

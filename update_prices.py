@@ -167,6 +167,19 @@ def show(op):
     return ", ".join(parts)
 
 
+def keep_previous(op, new, today):
+    """Notes the price that `new` replaces, with the date we saw the change.
+    The app shows it as an up or down mark next to the price."""
+    for kind, bands in new.items():
+        old = op.get(kind)
+        if old and old != bands:
+            op.setdefault("previous", {})[kind] = {
+                "min": min(b["min"] for b in old),
+                "max": max(b["max"] for b in old),
+                "until": today.isoformat(),
+            }
+
+
 def update(data, today, fetch_text):
     """Updates `data` in place; returns (read, changes, problems):
     the names of the operators read, and two lists of text lines."""
@@ -194,6 +207,7 @@ def update(data, today, fetch_text):
         else:
             read.append(op["name"])
             before = show(op)
+            keep_previous(op, new, today)
             op.update(new)
             op["checked"] = today.isoformat()
             data["updated"] = today.isoformat()

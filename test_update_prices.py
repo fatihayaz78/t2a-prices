@@ -80,12 +80,22 @@ class UpdatePrices(unittest.TestCase):
 
     def test_normal_change_is_taken(self):
         data = book("lumicle")
-        _, changes, problems = up.update(
-            data, TODAY, lambda _: PAGES["lumicle"].replace("13.49", "14.25")
-        )
+        data["operators"][0].pop("previous", None)
+        data["operators"][0]["dc"] = [{"min": 13.49, "max": 13.49}]
+        page = PAGES["lumicle"].replace("13.49", "14.25")
+        _, changes, problems = up.update(data, TODAY, lambda _: page)
         self.assertEqual(problems, [])
         self.assertEqual(len(changes), 1)
-        self.assertEqual(data["operators"][0]["dc"], [{"min": 14.25, "max": 14.25}])
+        op = data["operators"][0]
+        self.assertEqual(op["dc"], [{"min": 14.25, "max": 14.25}])
+        replaced = {"min": 13.49, "max": 13.49, "until": "2026-12-29"}
+        self.assertEqual(op["previous"], {"dc": replaced})
+
+        # The next check finds the same price: the last change stays on record.
+        later = datetime.date(2027, 1, 5)
+        up.update(data, later, lambda _: page)
+        self.assertEqual(op["previous"], {"dc": replaced})
+        self.assertEqual(op["checked"], "2027-01-05")
 
     def test_old_manual_price_is_reported(self):
         data = book("elex")

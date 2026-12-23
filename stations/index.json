@@ -6,12 +6,34 @@
    "source": "ocm",
    "count": 2249,
    "generated": "2026-12-23T08:10:33Z",
-   "checked": "2026-12-23T08:10:33Z",
+   "checked": "2026-12-23T10:46:48Z",
    "bbox": [
     36.19186520328488,
     26.235158259248394,
     41.719265,
     44.275872
+   ],
+   "providers": [
+    {
+     "title": "Open Charge Map Contributors",
+     "license": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+     "count": 1741
+    },
+    {
+     "title": "Otopriz",
+     "license": "Licensed under CC0 by data sharing agreement",
+     "count": 425
+    },
+    {
+     "title": "Fix Charge",
+     "license": "Licensed under CC0 by data sharing agreement",
+     "count": 49
+    },
+    {
+     "title": "Toger.co",
+     "license": "Licensed under CC0  by data sharing agreement",
+     "count": 44
+    }
    ]
   },
   {
@@ -20,12 +42,19 @@
    "source": "ocm",
    "count": 37,
    "generated": "2026-12-23T08:10:34Z",
-   "checked": "2026-12-23T08:10:34Z",
+   "checked": "2026-12-23T10:46:48Z",
    "bbox": [
     7.00400028242241,
     98.0754990727379,
     20.1305064725089,
     104.32837706493535
+   ],
+   "providers": [
+    {
+     "title": "Open Charge Map Contributors",
+     "license": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+     "count": 37
+    }
    ]
   }
  ]

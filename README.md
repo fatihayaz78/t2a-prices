@@ -20,7 +20,7 @@ Are you an operator and want a price corrected or removed? Please open an issue.
 - When Open Charge Map can't be read or a list suddenly loses more than 20% of its stations, the published list stays.
 - The lists say nothing about whether a charger is free at the moment.
 
-To correct a station, edit `station_overrides.json` (its `_help` explains the fields).
+To correct a station, edit `station_overrides.json` (its `_help` explains the fields); a change on main is published at once.
 
 ## Batteries and ranges
 

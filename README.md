@@ -1,4 +1,4 @@
-# T2A prices
+# T2A prices, stations and batteries
 
 Published EV charging tariffs per operator (Turkey and Thailand), shown as **estimated prices** in the T2A Mobility app. The price at a station may differ; the operator's own app is always right.
 
@@ -10,6 +10,17 @@ Published EV charging tariffs per operator (Turkey and Thailand), shown as **est
 Operators that are not in the script are updated by hand: move the old price to `previous`, change the price, its `checked` date and the `updated` date at the top, then run `python3 test_update_prices.py`.
 
 Are you an operator and want a price corrected or removed? Please open an issue.
+
+## Charging stations
+
+`stations/` holds the stations of Turkey and Thailand that the app shows, one file per country. `build_stations.py` renews them every day in GitHub Actions; `stations/index.json` says when each list last changed (`generated`) and was last checked (`checked`).
+
+- Source: [Open Charge Map](https://openchargemap.org), © Open Charge Map contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some records come from Otopriz and Toger.co, which share them under CC0. Changed by us: fewer fields, and the corrections in `station_overrides.json`.
+- Records whose data provider does not allow free reuse are left out.
+- When Open Charge Map can't be read or a list suddenly loses more than 20% of its stations, the published list stays.
+- The lists say nothing about whether a charger is free at the moment.
+
+To correct a station, edit `station_overrides.json` (its `_help` explains the fields).
 
 ## Batteries and ranges
 

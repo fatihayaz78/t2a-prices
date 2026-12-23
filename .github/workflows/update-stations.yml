@@ -1,0 +1,53 @@
+name: Update stations
+
+# Every day 01:30 UTC (04:30 in Turkey): reads the stations of Turkey and
+# Thailand from Open Charge Map and commits the new lists, which the app
+# downloads at launch. When that fails, the published lists stay. Nobody is
+# emailed: a problem never fails the run.
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+  # A change to the list builder is tried on the real data, nothing is saved.
+  push:
+    paths:
+      - "build_stations.py"
+      - "test_build_stations.py"
+      - "station_overrides.json"
+      - ".github/workflows/update-stations.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stations-${{ github.ref }}
+
+jobs:
+  stations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Test the list builder
+        run: python3 test_build_stations.py
+
+      - name: Read the stations
+        env:
+          OCM_API_KEY: ${{ secrets.OCM_API_KEY }}
+        run: |
+          python3 build_stations.py ${{ github.event_name == 'push' && '--dry-run' || '' }} | tee out.txt
+          echo "::notice title=Stations::$(sed 's/%/%25/g' out.txt | awk 'BEGIN{ORS="%0A"}{print}')"
+          rm out.txt
+
+      - name: Commit the lists
+        if: ${{ github.event_name != 'push' }}
+        run: |
+          git add stations
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Daily station update"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

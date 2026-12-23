@@ -1,0 +1,21 @@
+{
+  "_help": "T2A's own corrections on top of Open Charge Map. remove: OCM IDs to hide. patch: {\"OCM ID\": {title,address,town,lat,lng,phone,access,operator,operational,cost,points,updated}}. updated is the day (YYYY-MM-DD) we checked the record; set it with every patch. add: our own stations (with \\\"country\\\":\\\"TH\\\" for outside Turkey; default TR), ids from 900000001 up, e.g. {\"id\":900000001,\"title\":\"...\",\"lat\":41.0,\"lng\":29.0,\"operator\":\"...\",\"operational\":true,\"connectors\":[{\"type\":\"CCS (Type 2)\",\"kw\":120,\"dc\":true,\"qty\":2}]}",
+  "remove": [
+    260238,
+    298994,
+    463948,
+    463981,
+    469604,
+    480516
+  ],
+  "patch": {},
+  "add": [],
+  "_removed_why": {
+    "469604": "test record",
+    "463981": "test record",
+    "463948": "test record",
+    "298994": "test record",
+    "480516": "duplicate of 480493",
+    "260238": "duplicate of 260208"
+  }
+}

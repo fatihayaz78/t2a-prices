@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-28",
  "operators": [
   {
    "id": "otopriz",
@@ -10,7 +10,7 @@
    ],
    "currency": "TRY",
    "source": "https://otopriz.com.tr/uyelik-ve-tarifeler",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "validFrom": "2026-01-20",
    "ac": [
     {
@@ -33,7 +33,7 @@
    ],
    "currency": "TRY",
    "source": "https://trugo.com.tr/price",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "ac": [
     {
      "min": 9.95,
@@ -53,7 +53,7 @@
    "aliases": [],
    "currency": "TRY",
    "source": "https://zes.net/tr/fiyatlandirma",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "ac": [
     {
      "min": 10.99,
@@ -73,7 +73,7 @@
    "aliases": [],
    "currency": "TRY",
    "source": "https://powersarj.com/fiyatlandirma/",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "ac": [
     {
      "min": 9.9,
@@ -93,7 +93,7 @@
    "aliases": [],
    "currency": "TRY",
    "source": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "validFrom": "2026-10-08",
    "ac": [
     {
@@ -116,7 +116,7 @@
    ],
    "currency": "TRY",
    "source": "https://torasarj.com/fiyatlar/",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "ac": [
     {
      "min": 9.99,
@@ -138,7 +138,7 @@
    ],
    "currency": "TRY",
    "source": "https://www.fixcharge.io/fiyatlar",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "ac": [
     {
      "min": 9.98,
@@ -160,7 +160,7 @@
    ],
    "currency": "TRY",
    "source": "https://enyakit.com.tr/ucretlendirme",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "dc": [
     {
      "min": 14.9,
@@ -217,7 +217,7 @@
    "aliases": [],
    "currency": "TRY",
    "source": "https://www.oto-jet.com.tr/fiyatlarimiz",
-   "checked": "2026-12-22",
+   "checked": "2026-12-28",
    "ac": [
     {
      "min": 10.99,

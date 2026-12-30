@@ -5,8 +5,8 @@
    "file": "stations_tr.json",
    "source": "ocm",
    "count": 2249,
-   "generated": "2026-12-29T01:46:24Z",
-   "checked": "2026-12-29T01:46:24Z",
+   "generated": "2026-12-30T01:39:17Z",
+   "checked": "2026-12-30T01:39:17Z",
    "bbox": [
     36.19186520328488,
     26.235158259248394,
@@ -41,8 +41,8 @@
    "file": "stations_th.json",
    "source": "ocm",
    "count": 37,
-   "generated": "2026-12-29T01:46:24Z",
-   "checked": "2026-12-29T01:46:24Z",
+   "generated": "2026-12-30T01:39:17Z",
+   "checked": "2026-12-30T01:39:17Z",
    "bbox": [
     7.00400028242241,
     98.0754990727379,

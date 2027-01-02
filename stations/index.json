@@ -4,12 +4,12 @@
    "code": "TR",
    "file": "stations_tr.json",
    "source": "ocm",
-   "count": 2249,
-   "generated": "2027-01-01T01:39:05Z",
-   "checked": "2027-01-01T01:39:05Z",
+   "count": 2250,
+   "generated": "2027-01-02T01:38:31Z",
+   "checked": "2027-01-02T01:38:31Z",
    "bbox": [
     36.19186520328488,
-    26.235158259248394,
+    -122.076575,
     41.719265,
     44.275872
    ],
@@ -17,7 +17,7 @@
     {
      "title": "Open Charge Map Contributors",
      "license": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
-     "count": 1741
+     "count": 1742
     },
     {
      "title": "Otopriz",
@@ -41,8 +41,8 @@
    "file": "stations_th.json",
    "source": "ocm",
    "count": 37,
-   "generated": "2027-01-01T01:39:05Z",
-   "checked": "2027-01-01T01:39:05Z",
+   "generated": "2027-01-02T01:38:31Z",
+   "checked": "2027-01-02T01:38:31Z",
    "bbox": [
     7.00400028242241,
     98.0754990727379,
